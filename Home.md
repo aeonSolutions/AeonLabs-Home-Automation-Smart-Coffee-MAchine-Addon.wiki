@@ -19,7 +19,9 @@
 # Smart Coffee Machine Add-on
 
 ## How a conversation about an old, vintage, coffee machine turned into a smart device add-on project
+ During covid19 and lockdown times, back in 2021, Pedro Mendes and I went on a WhatsApp video call to catch up on a conversation ...about his old coffee machine. He went on describing all the issues and problems about it until I suggested to him, to refurbish it and do a technology upgrade. I made myself available to design and provide retrofitting instructions for his coffee machine.
 
+ Over the following months, I ended up dissembling my own vintage, power-hungry, [Philips Senseo](https://www.philips.co.uk/c-m-ho/coffee/senseo-coffee-machines/all#filters=SENSEO_SU) coffee machine, so I could do testing and bug hunting on both hardware revisions and firmware. 
 
 ## The Problem
 Nowadays there are countless coffee machines however with limited to no smart functionality. With this new way of doing work remotely buying a cup of coffee for a colleague, friend or family is not possible.
